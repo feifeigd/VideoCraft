@@ -1,0 +1,138 @@
+{
+  "note": "pub_date字段仅为recon_kit计算接口所需。original_pub_date=null的条目明确使用2026-12-06访问日作为最长复核间隔起算点，不冒充发布日期。实际开户、充值和上线前即时复核优先于日历计划。",
+  "claims": [
+    {
+      "claim": "[1] Seedance参数及准入",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[3] 万相图生视频参数",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[5] 可灵价表",
+      "class": "pricing",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[6] CosyVoice HTTP时间戳",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[7] CosyVoice音色支持表",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[8] CosyVoice普通音色示例",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[9] 豆包资源包价格",
+      "class": "pricing",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[11] fal参数交叉证据",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[12] n8n配音集成",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[13] CosyVoice目录价",
+      "class": "pricing",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[14] 万相标准目录价",
+      "class": "pricing",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[15] 万相Flash目录价",
+      "class": "pricing",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[16] 百炼服务协议",
+      "class": "legal",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[17] 方舟平台条款",
+      "class": "legal",
+      "pub_date": "2026-08-05",
+      "original_pub_date": "2026-08-05",
+      "date_basis": "publication"
+    },
+    {
+      "claim": "[18] 百炼体验说明",
+      "class": "legal",
+      "pub_date": "2026-07-17",
+      "original_pub_date": "2026-07-17",
+      "date_basis": "publication"
+    },
+    {
+      "claim": "[19] 百炼平台开通",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[20] 可灵官方接入",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[21] 豆包模型权限分层",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    },
+    {
+      "claim": "[22] 阿里云个人认证",
+      "class": "compatibility",
+      "pub_date": "2026-12-06",
+      "original_pub_date": null,
+      "date_basis": "accessed_fallback_not_publication"
+    }
+  ]
+}
